@@ -11,6 +11,8 @@ Felt cute might delete later
   <img width="240"  alt="image" src="https://github.com/user-attachments/assets/a909d4ca-a46b-4764-828f-c7be14802859" />
   <img width="240"  alt="AUG LC BADGE" src="https://github.com/user-attachments/assets/2d66e6b6-580a-4861-8c30-c9a2602457f8" />
   <img width="240"  alt="SEP LC" src="https://github.com/user-attachments/assets/764ab9f3-9d62-4bf9-b2be-df872b6d5b88" />
+  <img width="240"  alt="oct lc" src="https://github.com/user-attachments/assets/8c49d837-1052-4c1a-87e8-10c3ad233af6" />
+
 
 
 
